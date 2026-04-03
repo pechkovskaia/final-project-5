@@ -1,3 +1,6 @@
+// я загружала изначально свой код на гитхаб, не знаю почему вы его не видите ://
+// https://github.com/pechkovskaia/final-project-5
+
 import java.util.List;
 import java.util.Scanner;
 import java.util.ArrayList;
