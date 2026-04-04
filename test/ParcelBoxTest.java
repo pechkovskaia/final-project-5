@@ -1,5 +1,5 @@
-package tests;
-import delivery.*;
+
+import ru.yandex.practicum.delivery.*;
 import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
 
