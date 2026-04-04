@@ -1,6 +1,6 @@
+package delivery;
 import java.util.ArrayList;
 import java.util.List;
-
 public class ParcelBox<T extends Parcel> {
 
     private List<T> parcels = new ArrayList<>();

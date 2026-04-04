@@ -1,5 +1,7 @@
+package tests;
+import delivery.*;
+import org.junit.jupiter.api.Assertions;
 import org.junit.jupiter.api.Test;
-import static org.junit.jupiter.api.Assertions.*;
 
 public class ParcelBoxTest {
 
@@ -10,7 +12,7 @@ public class ParcelBoxTest {
         StandardParcel parcel = new StandardParcel("Набор косметики", 10, "Москва", 1);
         box.addParcel(parcel);
 
-        assertEquals(1, box.getAllParcels().size());
+        Assertions.assertEquals(1, box.getAllParcels().size());
     }
 
     @Test
@@ -23,6 +25,6 @@ public class ParcelBoxTest {
         box.addParcel(p1);
         box.addParcel(p2);
 
-        assertEquals(1, box.getAllParcels().size());
+        Assertions.assertEquals(1, box.getAllParcels().size());
     }
 }

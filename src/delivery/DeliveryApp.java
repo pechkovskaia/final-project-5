@@ -1,12 +1,10 @@
-// я загружала изначально свой код на гитхаб, не знаю почему вы его не видите ://
-// https://github.com/pechkovskaia/final-project-5
 
+package delivery;
 import java.util.List;
 import java.util.Scanner;
 import java.util.ArrayList;
 
 public class DeliveryApp {
-
     private static final Scanner scanner = new Scanner(System.in);
     private static List<Parcel> allParcels = new ArrayList<>();
     private static List<Trackable> trackableItems = new ArrayList<>();
