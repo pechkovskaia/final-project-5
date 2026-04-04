@@ -1,5 +1,5 @@
 
-package delivery;
+package ru.yandex.practicum.delivery;
 import java.util.List;
 import java.util.Scanner;
 import java.util.ArrayList;

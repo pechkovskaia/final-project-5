@@ -1,4 +1,4 @@
-package delivery;
+package ru.yandex.practicum.delivery;
 abstract  public class Parcel {
 
     protected String description;

@@ -1,4 +1,4 @@
-package delivery;
+package ru.yandex.practicum.delivery;
 import java.util.ArrayList;
 import java.util.List;
 public class ParcelBox<T extends Parcel> {

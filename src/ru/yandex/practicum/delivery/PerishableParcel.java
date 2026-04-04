@@ -1,5 +1,5 @@
 // скоропортящаяся посылка
-package delivery;
+package ru.yandex.practicum.delivery;
 public class PerishableParcel extends Parcel {
     int timeToLive;
 
